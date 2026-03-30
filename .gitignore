@@ -416,3 +416,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+dotnet-clean-architecture-api/.idea/.idea.dotnet-clean-architecture-api/.idea/encodings.xml
+dotnet-clean-architecture-api/.idea/.idea.dotnet-clean-architecture-api/.idea/indexLayout.xml
+dotnet-clean-architecture-api/.idea/.idea.dotnet-clean-architecture-api/.idea/vcs.xml
+/dotnet-clean-architecture-api/.idea
